@@ -73,7 +73,7 @@
 </STYLE>
 
 
-https://limewire.com/?referrer=pq7i8xx7p2
+
 $ cat /ITIServices/TSMStatus/bin/GREEN_PROJECT_BK_STATUS
 ############################################################################
 # This Report will show TSM Query Event Out as a HTML and Txt form         #
@@ -391,4 +391,5 @@ cat $EMAILTO $HTMLOUT |/usr/sbin/sendmail -t
 fi
 
 ######################## Help END ########################
+
 
